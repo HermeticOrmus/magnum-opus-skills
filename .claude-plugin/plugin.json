@@ -1,0 +1,12 @@
+{
+  "name": "magnum-opus-skills",
+  "description": "One skill for the seven-stage Magnum Opus workflow: calcination, dissolution, separation, conjunction, fermentation, distillation, coagulation",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/magnum-opus-skills",
+  "repository": "https://github.com/HermeticOrmus/magnum-opus-skills",
+  "license": "MIT",
+  "keywords": ["magnum-opus", "workflow", "refactoring", "transformation", "skills"]
+}
