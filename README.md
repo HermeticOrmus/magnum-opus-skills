@@ -17,6 +17,8 @@
 
 ---
 
+**Install in one line:** see [Install](#install).
+
 > **A single `CLAUDE.md` for the seven-stage Magnum Opus engineering workflow. Alchemy applied to software project transformation.**
 
 > *"Solve et coagula."* — Dissolve and coagulate.
@@ -63,11 +65,41 @@ The other six stages (`dissolve`, `separate`, `conjoin`, `ferment`, `distill`, `
 
 ## Install
 
+One line, from a shell. It adds this repo as a plugin marketplace and installs the plugin (Claude Code 2.1.292 or later):
+
+```bash
+claude plugin install magnum-opus-skills --marketplace HermeticOrmus/magnum-opus-skills
+```
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/magnum-opus-skills
+claude plugin install magnum-opus-skills@magnum-opus-skills
+```
+
+Check what it loaded. The component inventory reads `Skills (1)  magnum-opus`; in a session the skill is `/magnum-opus-skills:magnum-opus`:
+
+```bash
+claude plugin details magnum-opus-skills
+```
+
+### Manual copy (fallback)
+
+The skill, copied by hand:
+
+```bash
+git clone https://github.com/HermeticOrmus/magnum-opus-skills.git
+mkdir -p ~/.claude/skills && cp -r magnum-opus-skills/skills/magnum-opus ~/.claude/skills/
+```
+
+Or only the `CLAUDE.md`, in your project root:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/magnum-opus-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/magnum-opus/) or [Cursor rule](.cursor/rules/magnum-opus.mdc).
+Or as a [Cursor rule](.cursor/rules/magnum-opus.mdc).
 
 ## Why alchemy
 
